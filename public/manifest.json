@@ -1,0 +1,10 @@
+{
+  "name": "DesiDiya Executive Sales Command",
+  "short_name": "DesiDiya Sales",
+  "description": "Mobile-friendly E-Commerce & Quick-Commerce Executive Sales Dashboard for DesiDiya.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFDF9",
+  "theme_color": "#D97706",
+  "orientation": "portrait-primary"
+}

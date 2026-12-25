@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "platform": "Blinkit",
+      "channel_type": "Quick-Commerce",
+      "url": "https://drive.google.com/file/d/13Zcq-rYp-n555Wob6QXzwIF_M2_qAFd4/view?usp=drivesdk",
+      "local_file": "Blinkit Tracker.xlsx",
+      "preferred_tabs": ["Sales Data", "Sale Data", "Sales"]
+    },
+    {
+      "platform": "Zepto",
+      "channel_type": "Quick-Commerce",
+      "url": "https://drive.google.com/file/d/1PWYqgOIDFoHh95oRMLir7YhQRqaPVYbQ/view?usp=drivesdk",
+      "local_file": "Zepto Tracker.xlsx",
+      "preferred_tabs": ["Sales Data", "Sale Data", "Sales"]
+    },
+    {
+      "platform": "Swiggy",
+      "channel_type": "Quick-Commerce",
+      "url": "https://drive.google.com/file/d/1cpasq_9RfJrG7Gyq5o0A_aaZVrDitXjF/view?usp=drivesdk",
+      "local_file": "Swiggy Tracker.xlsx",
+      "preferred_tabs": ["Sales Data", "Sale Data", "Sales"]
+    },
+    {
+      "platform": "BigBasket",
+      "channel_type": "Quick-Commerce",
+      "url": "https://drive.google.com/file/d/111ZsKPenbfOjxrcrldtphFTSceVsH9kt/view?usp=drivesdk",
+      "local_file": "BigBasket Tracker.xlsx",
+      "preferred_tabs": ["Sales Data", "Sale Data", "Sales"]
+    },
+    {
+      "platform": "Flipkart",
+      "channel_type": "Marketplace",
+      "url": "https://drive.google.com/file/d/1WtxKyAzGNWeDmVTx14knbBPpk1ck0DVZ/view?usp=drivesdk",
+      "local_file": "Flipkart Tracker.xlsx",
+      "preferred_tabs": ["Sales Data", "Sale Data", "Sales"]
+    }
+  ]
+}
