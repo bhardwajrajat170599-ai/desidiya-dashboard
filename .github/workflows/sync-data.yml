@@ -2,8 +2,8 @@ name: Sync DesiDiya Sales Data
 
 on:
   schedule:
-    # Runs daily at 9:00 AM IST (03:30 UTC)
-    - cron: '30 3 * * *'
+    # Runs daily at 12:00 PM IST (06:30 UTC)
+    - cron: '30 6 * * *'
   workflow_dispatch:
 
 permissions:

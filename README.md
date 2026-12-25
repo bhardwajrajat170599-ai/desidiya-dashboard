@@ -16,11 +16,11 @@ A mobile-friendly, password-protected E-Commerce & Quick-Commerce Executive Sale
 
 ---
 
-## 2. GitHub Setup & Daily Auto-Sync (9:00 AM IST)
+## 2. GitHub Setup & Daily Auto-Sync (12:00 PM IST)
 1. Push this repository to GitHub (make sure the default branch is `main`).
 2. In your GitHub repo, go to **Settings → Secrets and variables → Actions → New repository secret**.
 3. Create a secret named **`GOOGLE_CREDENTIALS_JSON`** and paste the entire contents of your downloaded JSON key file.
-4. The workflow in `.github/workflows/sync-data.yml` will automatically run every day at **9:00 AM IST** (`03:30 UTC`), pull the latest trackers, regenerate `public/data/*.json`, and commit the updated files back to `main`.
+4. The workflow in `.github/workflows/sync-data.yml` will automatically run every day at **12:00 PM IST** (`06:30 UTC`), pull the latest trackers, regenerate `public/data/*.json`, and commit the updated files back to `main`.
 5. You can also trigger it manually anytime from the **Actions** tab → **Sync DesiDiya Sales Data** → **Run workflow**.
 
 ---
